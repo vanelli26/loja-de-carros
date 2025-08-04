@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./styles.css">
+        <title>Baita Projeto</title>
+    </head>
+    <body>
+        <header>
+            <img src="./img/jaguara.png" alt="Logo do Projeto">
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>Carros</li>
+                    <li>Contato</li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="container">
+            <div class="list">
+                <div class="item active">
+                    <div class="car-img">
+                        <img src="./img/1.png" alt="Imagem do Carro">
+                    </div>
+                    <div class="content">
+                        <p class="car-information">
+                            2023 • 5.000 km • Único dono
+                        </p>
+                        <h2>
+                            911 Turbo S
+                        </h2>
+                        <p class="description">
+                            O Porsche 911 Turbo S é o ápice da engenharia alemã, equipado com motor biturbo de 650 cv que acelera de 0-100 km/h em apenas 2,7 segundos. Este exemplar em estado de concurso possui interior em couro premium, sistema de som Burmester e todos os opcionais de fábrica.
+                        </p>
+                        <button class="information">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="car-img">
+                        <img src="./img/2.png" alt="Imagem do Carro">
+                    </div>
+                    <div class="content">
+                        <p class="car-information">
+                            2022 • 12.000 km • Revisões em dia
+                        </p>
+                        <h2>
+                            Ferrari F8
+                        </h2>
+                        <p class="description">
+                            A Ferrari F8 Tributo representa 50 anos de motores V8 da marca italiana. Com 720 cv de potência pura, este modelo alcança 340 km/h e acelera de 0-100 km/h em 2,9 segundos. Equipada com suspensão ativa, freios carbon-ceramic e sistema de telemetria avançado.
+                        </p>
+                        <button class="information">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="car-img">
+                        <img src="./img/3.png" alt="Imagem do Carro">
+                    </div>
+                    <div class="content">
+                        <p class="car-information">
+                            2024 • 2.500 km • Estado de zero
+                        </p>
+                        <h2>
+                            Huracán EVO
+                        </h2>
+                        <p class="description">
+                            O Lamborghini Huracán EVO combina a força bruta do motor V10 de 640 cv com a elegância italiana. Dotado de tração integral e sistema de direção dinâmica, oferece uma experiência de condução única. Interior personalizado em Alcantara e fibra de carbono completam este exemplar exclusivo.
+                        </p>
+                        <button class="information">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrows">
+                <button id="prev">
+                    <img src="./img/arrow.png" alt="Seta para a esquerda">
+                </button>
+                <button id="next">
+                    <img src="./img/arrow.png" alt="Seta para a direita">
+                </button>
+            </div>
+
+            <div class="indicators">
+                <div class="number">01</div>
+                <ul>
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </div>
+        </section>
+
+        <script src="./scripts.js"></script>
+    </body>
+</html>
